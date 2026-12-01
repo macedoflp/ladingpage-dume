@@ -1,0 +1,6 @@
+export type * from './navigation'
+export type * from './hero'
+export type * from './services'
+export type * from './project'
+export type * from './process'
+export type * from './faq'

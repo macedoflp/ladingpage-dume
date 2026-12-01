@@ -1,0 +1,8 @@
+export { Hero } from './Hero/Hero'
+export { About } from './About/About'
+export { Portfolio } from './Portfolio/Portfolio'
+export { Services } from './Services/Services'
+export { ProcessAndDifferentials } from './Process/ProcessAndDifferentials'
+export { EmotionalCallout } from './EmotionalCallout/EmotionalCallout'
+export { FAQ } from './FAQ/FAQ'
+export { Contact } from './Contact/Contact'
